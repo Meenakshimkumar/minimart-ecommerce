@@ -1,0 +1,13 @@
+package com.project.ecommerce.minimart;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class MinimartApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
